@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: n8n-public
+    env: docker
+    plan: free
+    dockerImage: n8nio/n8n
+    healthCheckPath: /healthz
+
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: "true"
+      - key: N8N_BASIC_AUTH_USER
+        value: "christos369"
+      - key: N8N_BASIC_AUTH_PASSWORD
+        value: "Solely@99"
